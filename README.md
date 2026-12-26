@@ -44,8 +44,8 @@ System: 404, empty search, payment failed, maintenance.
 ## Demo behaviour
 
 - Twenty illustrative product cards use simple numbers from 1 to 20 and have no product photographs. Prices and specifications are samples.
-- Supplied photographs are used only in the storefront's visual/editorial areas; the logo is shown as the Pumpstore wordmark.
-- Cart, wishlist, compare list and recently viewed products persist in the visitor's browser using local storage.
+- Supplied photographs are used only in storefront visual areas; the logo is shown as the Pumpstore wordmark. Product cards use numbered placeholders and no product photos.
+- Cart, wishlist, compare list and recently viewed products persist in the visitor's browser using local storage. A demo account is required before adding items or opening account-only checkout and order pages; the demo stores only an account-created flag, not profile details.
 - Quote requests open a prefilled WhatsApp message to +91 99640 71974.
 - Contact links use the supplied phone +91 99640 71974, email younus@pumpstore.in and Bengaluru address.
 - The language selector supports English, Kannada, Hindi, Tamil and Telugu across the storefront. The shared translator applies to page text and accessible labels, including content rendered after navigation; add a matching entry to `extraLocaleCopy` for any new product name or custom phrase to guarantee a complete translation.
