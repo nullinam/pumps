@@ -29,7 +29,7 @@ GitHub Actions builds `dist/` and publishes it to GitHub Pages after pushes to `
 
 Storefront: home, shop all, categories, brands, new arrivals, best sellers, offers.
 
-Discovery: search results, product details, compare, recently viewed.
+Discovery: search results, category and brand listings, product details, compare, recently viewed.
 
 Shopping: cart, checkout demo, order confirmation demo, order tracking form, shipping and delivery, returns and refunds.
 
@@ -43,11 +43,12 @@ System: 404, empty search, payment failed, maintenance.
 
 ## Demo behaviour
 
-- Twenty sample pump and accessory cards demonstrate listing, filters, sorting, detail, compare, wishlist and cart UI. The supplied Pumpstore wordmark and water, pump and well photos are included under public/images.
+- Twenty illustrative product cards are numbered 01–20 and have no product photographs. Prices and specifications are samples.
+- Supplied photographs are used only in the storefront's visual/editorial areas; the logo is shown as the Pumpstore wordmark.
 - Cart, wishlist, compare list and recently viewed products persist in the visitor's browser using local storage.
 - Quote requests open a prefilled WhatsApp message to +91 99640 71974.
 - Contact links use the supplied phone +91 99640 71974, email younus@pumpstore.in and Bengaluru address.
-- The language selector switches the main storefront, shopping and enquiry UI between English, Kannada, Hindi, Tamil and Telugu. Review translations with native speakers before a production launch.
+- The language selector supports English, Kannada, Hindi, Tamil and Telugu across the storefront. The shared translator applies to page text and accessible labels, including content rendered after navigation; add a matching entry to `extraLocaleCopy` for any new product name or custom phrase to guarantee a complete translation.
 - Sample product prices, product specs and cards are illustrative. Confirm all commercial details before publishing real inventory.
 
 ## Production integration still required
