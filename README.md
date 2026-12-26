@@ -43,7 +43,7 @@ System: 404, empty search, payment failed, maintenance.
 
 ## Demo behaviour
 
-- Twenty illustrative product cards are numbered 1–20 and have no product photographs. Prices and specifications are samples.
+- Twenty illustrative product cards use simple numbers from 1 to 20 and have no product photographs. Prices and specifications are samples.
 - Supplied photographs are used only in the storefront's visual/editorial areas; the logo is shown as the Pumpstore wordmark.
 - Cart, wishlist, compare list and recently viewed products persist in the visitor's browser using local storage.
 - Quote requests open a prefilled WhatsApp message to +91 99640 71974.
