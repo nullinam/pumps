@@ -43,11 +43,11 @@ System: 404, empty search, payment failed, maintenance.
 
 ## Demo behaviour
 
-- Twenty sample pump and accessory cards demonstrate listing, filters, sorting, detail, compare, wishlist and cart UI.
+- Twenty sample pump and accessory cards demonstrate listing, filters, sorting, detail, compare, wishlist and cart UI. The supplied Pumpstore wordmark and water, pump and well photos are included under public/images.
 - Cart, wishlist, compare list and recently viewed products persist in the visitor's browser using local storage.
 - Quote requests open a prefilled WhatsApp message to +91 99640 71974.
 - Contact links use the supplied phone +91 99640 71974, email younus@pumpstore.in and Bengaluru address.
-- The language selector lists English, Kannada, Hindi, Tamil and Telugu. The prototype currently has English page copy; translated page copy should be reviewed and added before a multilingual production launch.
+- The language selector switches the main storefront, shopping and enquiry UI between English, Kannada, Hindi, Tamil and Telugu. Review translations with native speakers before a production launch.
 - Sample product prices, product specs and cards are illustrative. Confirm all commercial details before publishing real inventory.
 
 ## Production integration still required
